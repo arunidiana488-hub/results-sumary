@@ -1,0 +1,15 @@
+.continue-button {
+  width: 100%;
+  background: #303b59;
+  color: white;
+  padding: 14px;
+  border-radius: 30px;
+  border: none;
+  margin-top: 20px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.continue-button:hover {
+  background: #7755ff;
+}

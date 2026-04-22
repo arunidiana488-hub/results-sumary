@@ -1,0 +1,43 @@
+.summary-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 14px;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  font-weight: 500;
+}
+
+/* COLORES MÁS PARECIDOS AL DISEÑO */
+.reaction {
+  background: #fff6f5;
+  color: #ff5757;
+}
+
+.memory {
+  background: #fffbf2;
+  color: #ffb01f;
+}
+
+.verbal {
+  background: #f2fbfa;
+  color: #00bd91;
+}
+
+.visual {
+  background: #f3f3fd;
+  color: #1125d6;
+}
+
+.summary-left {
+  display: flex;
+  gap: 10px;
+}
+
+.score {
+  color: black;
+  font-weight: bold;
+}
+
+.total {
+  color: gray;
+}
